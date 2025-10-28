@@ -1,4 +1,5 @@
 function getCurrentTime() {
-return new Date().toLocaleString();
+    return new Date().toLocaleString();
 }
+
 module.exports = { getCurrentTime };
